@@ -15,7 +15,7 @@ Version 2.0 brings modernized Discord.py 2.x support, proper slash commands, imp
   <Category>Downloaders:</Category>
   <WebUI/>
   <TemplateURL>https://raw.githubusercontent.com/Entree3k/Unraid-Templates/main/qbithelparr/qbithelparr.xml</TemplateURL>
-  <Icon>https://i.imgur.com/kQSCON6.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Entree3k/Unraid-Templates/main/images/qbithelparr-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
